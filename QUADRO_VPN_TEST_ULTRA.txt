@@ -1,7 +1,8 @@
 #profile-title: base64:UVVBRFJPIFZQTiBURVNUIFVMVFJB
-#profile-update-interval: 12
 #subscription-userinfo: upload=0; download=0; total=53687091200; expire=1797361199
+#profile-update-interval: 12
 #subscription-always-hwid-enable: 1
+#sub-expire: 1
 #announce: base64:VEVTVCBWMg==
 vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?flow=xtls-rprx-vision&encryption=none&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&type=tcp&headerType=none#%F0%9F%9B%9C%E2%86%93ULTRA%20Servers%E2%86%93%F0%9F%92%BB
 vless://5a63d737-bfc7-4a60-a67f-f2920843bedb@48.102.56.211:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.reichelt.de&fp=firefox&pbk=0n2dmELbprmK5zX13LzOSGW5L5XfDVX8B_TefQ4etCE&type=tcp&headerType=none#%F0%9F%87%A7%F0%9F%87%BEBelarus%7CULTRA%F0%9F%93%B1
