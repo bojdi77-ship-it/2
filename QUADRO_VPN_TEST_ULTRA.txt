@@ -1,9 +1,10 @@
-#profile-title: base64:UVVBRFJPIFZQTiBURVNUIFVMVFJB
-#subscription-userinfo: upload=0; download=0; total=53687091200; expire=1797361199
+#profile-title: base64:8J+TsVVMVFJBIFYx8J+TsSBWZXJzaW9uIGV1cm9wZfCfh6rwn4e6
+#subscription-userinfo: upload=0; download=0; total=268435456000; expire=1795287599
 #profile-update-interval: 12
 #subscription-always-hwid-enable: 1
 #sub-expire: 1
-#announce: base64:VEVTVCBWMg==
+#announce: base64:VjEuMCBFVVJPUEUgVUxUUkHwn5Ox8J+HqvCfh7o=
+
 
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@35752dr.es1.hopnode.icu:25330?flow=xtls-rprx-vision&encryption=none&security=reality&sni=35752dr.es1.hopnode.icu&fp=firefox&pbk=-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8&sid=d5ecb7f638c7d229&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%BA%E2%86%93ULTRA%20EUROPE%E2%86%93%F0%9F%87%AA%F0%9F%87%BA
 
